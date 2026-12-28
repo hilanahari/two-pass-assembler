@@ -1,0 +1,10 @@
+# build output
+*.o
+myproject
+myproject.exe
+
+# assembler output
+*.am
+*.ob
+*.ent
+*.ext
